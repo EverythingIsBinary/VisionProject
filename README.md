@@ -9,7 +9,7 @@ Guidance is passed to the KM vessel script via a shared file. For ascent, the gu
 
 A custom multi-function display (Orbiter MFD) was developed to give pilot controlled launch. The Flight Control System (FCS) MFD allows the pilot to select the guidance script for the launch scenario, start the launch script and monitor launch stages, attitude and altitude as the script runs.
 
-**Future Developments**
+## Future Development
 
 - Extend FCS to set and display Mission-Elapsed Time (MET), perform manual burn, timed burn, set attitude.
 - Develop: guidance for transfer from Earth orbit to Moon orbit.
@@ -18,3 +18,7 @@ A custom multi-function display (Orbiter MFD) was developed to give pilot contro
 - transfer from Moon orbit to Earth
 - re-entry programme
 - Earth landing programme
+
+## Development & AI Collaboration
+
+This project was developed in collaboration with AI tools—specifically **Gemini**, **ChatGPT**, and **GitHub Copilot**—which assisted with code generation, troubleshooting, and structure. All architecture, logic, and final testing were reviewed and verified by the author.
