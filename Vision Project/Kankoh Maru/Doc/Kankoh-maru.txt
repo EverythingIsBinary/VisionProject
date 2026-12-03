@@ -1,0 +1,36 @@
+Kankoh-maru
+
+Function: Manned Re-usable rocket
+Country of origin: Japan
+
+Size
+Height:     22m (72.00ft)- (23.5m)
+Diameter:   18m (59ft)
+Mass:       550t (1,210,000lb)
+Dry Mass:   50t
+
+Thrust:
+LE-9B-3 Boosters - sea level : 162,959 lbs, 725,000 N 
+LE-9S-3 Sustainers - vacuum : 193,527 lbs, 861,000 N 
+
+Stages: 1
+Passengers: 50
+Capacity Payload to LEO: 4t (8,800lb)
+
+Launch history: Status Proposed
+
+Japanese manned spacecraft. Study 1995. Kawasaki design for single stage to orbit reusable booster. Would carry 50 passengers to orbiting hotels or fast intercontinental flights.
+The Transportation Research Committee is led by Kawasaki Heavy Industries, and members of the committee include staff from Mitsubishi Heavy Industries, Fuji Heavy Industries, Ishikawajima Harima Heavy Industries, Nissan Motor Company, All Nippon Airways, Teisan, Japan Aircraft Development Corporation and the Institute of Space and Astronautical Science. The Committee held 9 meetings during 1993 and 1994, and produced the conceptual design of the " Kankoh-maru" VTOL SSTO vehicle.
+Using existing and near-term technology the Kawasaki S-1 is an aluminum and composite, vertical-takeoff, vertical landing, base-first entry, single-stage to orbit spacecraft. Each vehicle is designed to fly 300 times per year, and to have a 10 year life.
+Thrust for takeoff is supplied by 12 Mitsubishi LE-9 engines, burning liquid oxygen and liquid hydrogen. 4 of the engines are LE-9B-3 "booster" engines, optimized for low altitude operation. The other 8 engines are LE-9S-3 "Sustainer" engines, optimized for vacuum operation. The vehicle afterbody is designed to use the vehicle exhaust and the atmosphere as an "aerospike" nozzle to increase efficiency at all altitudes. 
+
+Sources- P Collins & K Isozaki, 1996, "JRS Research Activities for Space Tourism", Advances in the Astronautical Sciences, AAS, pp 521- 528..
+E Anderson, "Kankoh Maru Flight Manual"
+uchumaru.com
+
+
+Keys:
+G: gear
+K: dock cover
+SHIFT+NUMPD 1: sustainer engine covers
+SHIFT+NUMPD 2: booster engine covers
